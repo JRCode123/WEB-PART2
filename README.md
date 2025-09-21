@@ -1,4 +1,4 @@
-# WEB-PART1
+# WEB-PART2
 website proposal
 
 
@@ -11,6 +11,3 @@ website proposal
 - Implemented responsive design with media queries for desktop, tablet, and mobile.
 - Used relative units (`em`, `rem`, `%`) for font sizes and widths.
 - Tested responsiveness using browser developer tools.
-
-### Screenshots Evidence
-(Insert screenshots of website on desktop, tablet, and mobile views here.)
